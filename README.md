@@ -17,6 +17,9 @@ This repository holds the **article content** (Thinking essays, their metadata, 
 ├── content/
 │   ├── featured.json             # Manifest of featured articles (ordered; first = most prominent)
 │   ├── featured/                 # (reserved) optional per-feature assets/overrides
+│   ├── golf/                     # Golf section — standalone pages
+│   │   └── golf-performance/
+│   │       └── golf_performance_v4.html  # Self-contained Golf Performance page (v4)
 │   └── thinking/                 # One folder per Thinking article, keyed by slug
 │       └── anthropic-30-trillion-question/
 │           ├── index.md          # Article body (Markdown + YAML front-matter) — the content source
